@@ -1,0 +1,37 @@
+[
+    {
+        "nombre": "Juan Pérez",
+        "peso": "75",
+        "altura": "1.75",
+        "gordura": "15",
+        "imc": "24.5"
+    },
+    {
+        "nombre": "María García",
+        "peso": "62",
+        "altura": "1.60",
+        "gordura": "22",
+        "imc": "24.2"
+    },
+    {
+        "nombre": "Carlos López",
+        "peso": "88",
+        "altura": "1.80",
+        "gordura": "18",
+        "imc": "27.2"
+    },
+    {
+        "nombre": "Ana Martínez",
+        "peso": "58",
+        "altura": "1.65",
+        "gordura": "20",
+        "imc": "21.3"
+    },
+    {
+        "nombre": "Pedro Rodríguez",
+        "peso": "92",
+        "altura": "1.78",
+        "gordura": "25",
+        "imc": "29.1"
+    }
+]
